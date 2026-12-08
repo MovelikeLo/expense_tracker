@@ -70,7 +70,10 @@ class _ExpensesState extends State<Expenses> {
 
   @override
   Widget build(BuildContext context) {
+    print("width ${MediaQuery.of(context).size.width}");
+    print("Height ${MediaQuery.of(context).size.height}");
     Widget mainContent = const Center(
+      
       child: Text("No expenses found. Click the + button to add one!"),
     );
     if (_registeredExpenses.isNotEmpty) {

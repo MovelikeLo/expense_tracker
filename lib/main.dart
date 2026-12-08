@@ -1,6 +1,7 @@
 //main
 import 'package:flutter/material.dart';
 import 'package:expense_tracker/widgets/expenses.dart';
+import 'package:flutter/services.dart';
 ColorScheme kColorScheme = ColorScheme.fromSeed(
   seedColor:  Color.fromARGB(255, 96, 59, 181),
 );
@@ -9,6 +10,12 @@ var kDarkColorScheme = ColorScheme.fromSeed(
   brightness: Brightness.dark,
 );
 void main() {
+  WidgetsFlutterBinding.ensureInitialized();
+  SystemChrome.setPreferredOrientations([
+    DeviceOrientation.portraitUp,
+  ]).then((fn) {
+    
+  });
   runApp(
     MaterialApp(
       theme: ThemeData(
